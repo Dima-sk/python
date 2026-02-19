@@ -1,0 +1,1 @@
+print('\n'.join(input().strip().split('.')[::-1]))

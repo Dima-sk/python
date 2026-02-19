@@ -1,0 +1,1 @@
+import sys; print(''.join(c for c in input() if c in '+0123456789'))
